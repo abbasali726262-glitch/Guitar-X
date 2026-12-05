@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guitar-X | Explore Iconic Guitars</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #090909; color: #f5f5f5; font-family: Arial, sans-serif; line-height: 1.7; }
+    .navbar { min-height: 76px; padding: 12px 7%; background: #17130f; border-bottom: 1px solid #966836; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .right h3 { margin: 0; color: #d6a15e; font-size: 29px; font-weight: 800; letter-spacing: 1px; }
+    .left ul { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 28px; margin: 0; padding: 0; }
+    .left ul li { list-style: none; }
+    .left ul li a { color: #f4e9dc; text-decoration: none; font-size: 15px; font-weight: 600; transition: color .2s ease; }
+    .left ul li a:hover { color: #d6a15e; }
+    .hero { position: relative; min-height: 470px; padding: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.78), rgba(0,0,0,.36), rgba(0,0,0,.78)); }
+    .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .58; }
+    .hero .text { position: relative; z-index: 1; max-width: 760px; padding: 70px 22px; color: white; }
+    .hero .text h1 { margin-bottom: 15px; color: #e4b477; font-size: clamp(42px, 7vw, 70px); font-weight: 800; letter-spacing: 2px; text-shadow: 0 3px 18px #000; }
+    .hero .text p { max-width: 650px; margin: auto; color: #f2eee8; font-size: 18px; }
+    .container.guitar-section { width: min(1100px, 90%); margin: 55px auto; padding: 0; }
+    .guitar-row { min-height: 350px; padding: 28px; align-items: center; background: #151515; border: 1px solid #30271e; border-radius: 16px; overflow: hidden; box-shadow: 0 12px 35px rgba(0,0,0,.25); }
+    .guitar-row .one { padding: 25px 35px; }
+    .one a { color: #d6a15e; text-decoration: none; }
+    .one a:hover { color: #f0c58f; }
+    .one h2 { margin-bottom: 18px; font-size: 30px; font-weight: 750; }
+    .one p { margin: 0; color: #c9c5bf; font-size: 15.5px; }
+    .two { display: flex; justify-content: center; align-items: center; padding: 18px; }
+    .two img { display: block; width: 100%; max-width: 330px; height: 330px; object-fit: contain; border-radius: 10px; transition: transform .3s ease; }
+    .two img:hover { transform: scale(1.04); }
+    footer { margin-top: 75px; padding: 35px 7% 20px; background: #17130f; border-top: 1px solid #966836; }
+    footer .container-fluid { max-width: 1150px; }
+    .list ul { margin: 0; padding: 0; }
+    .list ul li { margin: 8px 0; color: #d0c8be; list-style: none; text-align: left; overflow-wrap: anywhere; font-size: 14px; }
+    .list ul li a { color: #d6a15e; text-decoration: none; }
+    .list ul li a:hover { color: #fff; }
+    .footer-note { margin: 25px 0 0; padding-top: 15px; border-top: 1px solid #40352a; color: #8f877e; text-align: center; font-size: 12px; }
+    @media (max-width: 768px) {
+      .navbar { flex-direction: column; padding: 16px 5%; }
+      .left ul { justify-content: center; gap: 10px 18px; }
+      .hero { min-height: 390px; }
+      .hero .text p { font-size: 16px; }
+      .container.guitar-section { width: 92%; margin: 30px auto; }
+      .guitar-row { padding: 12px; }
+      .guitar-row .one { padding: 22px 16px 10px; }
+      .one h2 { font-size: 25px; }
+      .two img { height: 260px; }
+      footer .list { flex: 0 0 100%; margin: 10px 0; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="right"><h3>Guitar-X</h3></div>
+    <div class="left">
+      <ul>
+        <li><a href="strat2.html">Strat Guitar</a></li>
+        <li><a href="gibson2.html">Gibson Guitar</a></li>
+        <li><a href="tele.html">Tele Guitar</a></li>
+        <li><a href="gibson-sg.html">Gibson-SG Guitar</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="container-fluid hero">
+    <img src="data:image/webp;base64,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" alt="Guitar-X featured guitar background">
+    <div class="text">
+      <h1>Guitar World</h1>
+      <p>Explore iconic electric guitars, discover their unique designs, and learn about the sounds that shaped music.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="container guitar-section">
+      <div class="row guitar-row">
+        <div class="col-md-7 one">
+          <a href="strat2.html"><h2>Strat Guitar</h2></a>
+          <p>The Fender Stratocaster is one of the most famous and widely used electric guitars in the world. It was introduced in 1954 by the Fender Musical Instruments Corporation. It is known for its stylish design, comfortable body shape, and versatile sound. The Stratocaster usually features three single-coil pickups, which produce bright, clear, and smooth tones. It is commonly used in rock, blues, pop, and jazz music. Famous guitarists such as Jimi Hendrix, Eric Clapton, and David Gilmour have played Fender Stratocasters. Its excellent sound, comfort, and classic design make it a favorite among musicians around the world.</p>
+        </div>
+        <div class="col-md-5 two"><img src="https://th.bing.com/th/id/OIP.oNpO_cdU6O2LcQE0xfPZgQHaLI?w=137&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Fender Stratocaster guitar"></div>
+      </div>
+    </section>
+
+    <section class="container guitar-section">
+      <div class="row guitar-row">
+        <div class="col-md-7 one">
+          <a href="tele.html"><h2>Tele Guitar</h2></a>
+          <p>The Fender Telecaster is one of the most popular and iconic electric guitars in the world. It was introduced in 1950 by the Fender Musical Instruments Corporation and is known for its simple design, solid body, and bright, clear sound. The Telecaster usually features two single-coil pickups, which produce a sharp and distinctive tone. It is widely used in country, rock, blues, and pop music. Famous guitarists such as Bruce Springsteen, Keith Richards, and John 5 have played Fender Telecasters. Its durability, versatility, and classic appearance make it a favorite among guitarists worldwide.</p>
+        </div>
+        <div class="col-md-5 two"><img src="https://th.bing.com/th/id/OIP.cPotWPX-XxE_ZKlf3eYMDgHaMs?w=132&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Fender Telecaster guitar"></div>
+      </div>
+    </section>
+
+    <section class="container guitar-section">
+      <div class="row guitar-row">
+        <div class="col-md-7 one">
+          <a href="gibson2.html"><h2>Gibson Les Paul</h2></a>
+          <p>The Gibson Les Paul is one of the most famous and iconic electric guitars in the world. It was introduced in 1952 by the Gibson Guitar Corporation and designed with the help of guitarist Les Paul. The guitar is known for its beautiful design, solid mahogany body, warm and powerful sound, and excellent sustain. It is widely used in rock, blues, jazz, and heavy metal music. Many legendary guitarists, such as Jimmy Page, Slash, and Eric Clapton, have played Gibson Les Paul guitars. Its rich tone, high-quality craftsmanship, and classic appearance make it a favorite among musicians around the world.</p>
+        </div>
+        <div class="col-md-5 two"><img src="https://th.bing.com/th/id/OIP.EURN_vRvSYyC1Jl0HYpdVQHaLG?w=132&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Gibson Les Paul guitar"></div>
+      </div>
+    </section>
+
+    <section class="container guitar-section">
+      <div class="row guitar-row">
+        <div class="col-md-7 one">
+          <a href="gibson-sg.html"><h2>Gibson SG Guitar</h2></a>
+          <p>The Gibson SG is a famous electric guitar known for its stylish design, powerful sound, and lightweight body. It was first introduced in 1961 and became popular among rock and blues musicians. The SG has a solid mahogany body, two sharp horns, and a thin neck that makes it comfortable to play. It produces a rich, warm, and powerful sound, making it perfect for rock, blues, and heavy metal music. Many famous guitarists have used the Gibson SG, making it one of the most iconic electric guitars in music history.</p>
+        </div>
+        <div class="col-md-5 two"><img src="https://tse1.mm.bing.net/th/id/OIP.M1mpcGHXtDPimW6uCYrw4gHaI5?r=0&pid=ImgDet&w=185&h=222&c=7&dpr=1.3&o=7&rm=3" alt="Gibson SG guitar"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-4 list">
+          <ul>
+            <li><a href="strat2.html">Strat</a></li>
+            <li><a href="tele.html">Tele</a></li>
+            <li><a href="gibson2.html">Gibson Les Paul</a></li>
+            <li><a href="gibson-sg.html">Gibson SG</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 list">
+          <ul>
+            <li>CONTACT US NOW!: 03078765120</li>
+            <li>EMAIL: abbas8876@gmail.com</li>
+          </ul>
+        </div>
+        <div class="col-md-4 list">
+          <ul><li>Address: guitar center</li></ul>
+        </div>
+      </div>
+      <p class="footer-note">Guitar-X</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
