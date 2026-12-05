@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fender Telecaster | Guitar World</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #090909, #202020);
+            color: white;
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 25px;
+            color: #f39c12;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .back-link:hover {
+            color: white;
+            transform: translateX(-5px);
+        }
+
+        .box {
+            max-width: 1000px;
+            margin: auto;
+            background: #181818;
+            border: 1px solid #333;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+        }
+
+        .header {
+            text-align: center;
+            padding: 35px 20px;
+            background: linear-gradient(135deg, #292929, #111);
+        }
+
+        .header h1 {
+            font-size: 38px;
+            color: #f39c12;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            color: #bbb;
+            font-size: 16px;
+        }
+
+        .container {
+            display: flex;
+            align-items: center;
+            gap: 35px;
+            padding: 35px;
+        }
+
+        .text {
+            flex: 1;
+        }
+
+        .text h2 {
+            color: #f39c12;
+            margin-bottom: 20px;
+            font-size: 25px;
+        }
+
+        .info {
+            background: #252525;
+            padding: 13px 16px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            border-left: 4px solid #e67e22;
+            color: #ddd;
+            transition: 0.3s;
+        }
+
+        .info:hover {
+            background: #333;
+            transform: translateX(5px);
+        }
+
+        .info strong {
+            color: #f39c12;
+        }
+
+        .guitar-image {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .guitar-image img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+            border: 2px solid #444;
+            transition: 0.4s;
+        }
+
+        .guitar-image img:hover {
+            transform: scale(1.03);
+            border-color: #f39c12;
+        }
+
+        .about {
+            padding: 0 35px 30px;
+        }
+
+        .about h3 {
+            color: #f39c12;
+            font-size: 23px;
+            margin-bottom: 12px;
+        }
+
+        .about p {
+            color: #ccc;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .audio-section {
+            background: #222;
+            margin: 0 35px 30px;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .audio-section h3 {
+            color: #f39c12;
+            margin-bottom: 18px;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #101010;
+            color: #888;
+            border-top: 1px solid #333;
+            font-size: 14px;
+        }
+
+        @media (max-width: 750px) {
+            body {
+                padding: 20px 12px;
+            }
+
+            .container {
+                flex-direction: column-reverse;
+                padding: 22px;
+            }
+
+            .guitar-image {
+                width: 100%;
+            }
+
+            .guitar-image img {
+                height: 250px;
+            }
+
+            .header h1 {
+                font-size: 29px;
+            }
+
+            .about {
+                padding: 0 22px 25px;
+            }
+
+            .audio-section {
+                margin: 0 22px 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="Guitar-X.html" class="back-link">
+        ← Back to All Guitars
+    </a>
+
+    <div class="box">
+
+        <div class="header">
+            <h1>🎸 Fender Telecaster</h1>
+            <p>The Original Sound of Country and Rock</p>
+        </div>
+
+        <div class="container">
+
+            <div class="text">
+
+                <h2>Guitar Specifications</h2>
+
+                <div class="info">
+                    <strong>Market Price:</strong>
+                    $800 (Player Series) – $1,800 (American Pro)
+                </div>
+
+                <div class="info">
+                    <strong>Pickups:</strong> 2 Single-Coils
+                </div>
+
+                <div class="info">
+                    <strong>Body Wood:</strong> Ash or Alder
+                </div>
+
+                <div class="info">
+                    <strong>Famous Players:</strong>
+                    Keith Richards, Bruce Springsteen, Brad Paisley
+                </div>
+
+            </div>
+
+            <div class="guitar-image">
+                <img
+                    src="https://th.bing.com/th/id/OIP.BUealFDn2li3WLFUcVXWvwHaE8?w=264&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"
+                    alt="Fender Telecaster Electric Guitar">
+            </div>
+
+        </div>
+
+        <div class="about">
+
+            <h3>About This Guitar</h3>
+
+            <p>
+                The Fender Telecaster is one of the most iconic electric
+                guitars ever made. Known as a simple and reliable
+                workhorse, it features two single-coil pickups that
+                produce a bright, sharp and clear sound. Its famous
+                twang makes it especially popular in country, blues
+                and classic rock music.
+            </p>
+
+        </div>
+
+        <div class="audio-section">
+
+            <h3>🎵 Listen to the Fender Telecaster</h3>
+
+            <audio controls>
+                <source src="tele-sound.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+        </div>
+
+        <div class="footer">
+            © 2026 Guitar World | Explore the World of Guitars
+        </div>
+
+    </div>
+
+</body>
+</html>

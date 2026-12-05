@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fender Stratocaster</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #000000;
+      color: white;
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .box {
+      background: #181818;
+      padding: 30px;
+      border-radius: 12px;
+      border: 1px solid #966836;
+      box-shadow: 0 0 15px rgba(230, 126, 34, 0.15);
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 20px;
+      color: #e67e22;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .back-link:hover {
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-top: 25px;
+    }
+
+    img {
+      width: 100%;
+      max-width: 400px;
+      height: 350px;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 2px solid #966836;
+      padding: 8px;
+      background-color: #222;
+      transition: 0.3s;
+    }
+
+    img:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 15px #e67e22;
+    }
+
+    h1 {
+      color: #e6a15c;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    h3 {
+      color: #e67e22;
+      margin-top: 25px;
+    }
+
+    p {
+      color: #ddd;
+      line-height: 1.8;
+    }
+
+    strong {
+      color: #e6a15c;
+    }
+
+    .one {
+      background-color: #292929;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding: 15px;
+      }
+
+      .container {
+        flex-direction: column;
+      }
+
+      img {
+        max-width: 100%;
+        height: 280px;
+      }
+
+      .box {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a href="Guitar-X.html" class="back-link">← Back to All Guitars</a>
+
+  <div class="box">
+    <h1>Fender Stratocaster</h1>
+
+    <p><strong>Market Price:</strong> $800 (Player Series) – $2,200 (American Ultra)</p>
+    <p><strong>Pickups:</strong> 3 Single-Coils</p>
+    <p><strong>Body Wood:</strong> Alder</p>
+    <p><strong>Famous Players:</strong> Jimi Hendrix, Eric Clapton, John Mayer</p>
+
+    <h3>About this Guitar:</h3>
+
+    <p>The Stratocaster is one of the most popular electric guitars ever made. It has a comfortable contoured body and produces a clean, bright, and snappy sound.</p>
+
+    <h3>Listen to the Stratocaster:</h3>
+
+    <!-- Replace "strat-sound.mp3" with your own mp3 file in the same folder -->
+
+    <audio controls>
+      <source src="testing.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+    <div class="container">
+      <div class="text">
+      </div>
+
+      <img src="https://tse1.mm.bing.net/th/id/OIP.NFqSB_CAp97EyTmCMie6OwHaE8?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Fender Stratocaster Guitar">
+
+    </div>
+  </div>
+
+</body>
+</html>
